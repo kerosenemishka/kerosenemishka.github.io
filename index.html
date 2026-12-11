@@ -220,6 +220,9 @@ a{color:inherit}
 .proj h3{grid-column:1/-1;margin-top:0;padding-bottom:clamp(10px,1.6vw,18px);font-size:clamp(30px,3.1vw,40px);text-align:center;margin-bottom:8px}
 .proj-txt>.card:first-of-type{text-align:center}
 .proj-txt{display:grid;gap:18px}
+.proj.solo{grid-template-columns:minmax(0,1fr)}
+.proj.solo .proj-txt{width:min(100%,760px);justify-self:center;text-align:center}
+.proj.solo .proj-txt ul{display:inline-block;text-align:left}
 .proj-txt .lbl{color:var(--beige);font-size:22px}
 .henna{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .henna .photo{aspect-ratio:3/4}
@@ -267,26 +270,8 @@ a{color:inherit}
     </div>
   </article>
 
-  <article class="proj" id="maurice" style="margin-bottom:0">
+  <article class="proj solo" id="maurice" style="margin-bottom:0">
     <h3>Un voyage à Maurice</h3>
-    <div class="proj-pic">
-      <div class="photo maurice" role="img" aria-label="Illustration : île Maurice, lagon et montagne">
-        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
-          <defs>
-            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c9a0"/><stop offset="1" stop-color="#f6e2cc"/></linearGradient>
-            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fb3b3"/><stop offset="1" stop-color="#2f7f8f"/></linearGradient>
-          </defs>
-          <rect width="400" height="300" fill="url(#sky)"/>
-          <circle cx="300" cy="92" r="30" fill="#fbe7c6"/>
-          <path d="M40 190 L150 82 Q170 70 186 96 L230 150 L300 170 L360 190 Z" fill="#ab8d6b"/>
-          <path d="M150 82 Q170 70 186 96 L200 114 Q178 104 160 112 Z" fill="#c4a988"/>
-          <rect y="188" width="400" height="112" fill="url(#sea)"/>
-          <path d="M0 196 Q100 186 200 196 T400 196" stroke="#bfe3df" stroke-width="3" fill="none"/>
-          <path d="M0 232 Q100 222 200 232 T400 232" stroke="#9fd0cc" stroke-width="2" fill="none" opacity=".7"/>
-          <path d="M0 262 Q120 250 240 264 T400 262 V300 H0 Z" fill="#f1dcc0"/>
-        </svg>
-      </div>
-    </div>
     <div class="proj-txt">
       <div class="card"><p>Organisation d'un projet de voyage associatif à Maurice.</p></div>
       <div class="card"><p class="lbl">Compétences développées</p><ul><li>Le travail d'équipe</li><li>Mettre en place un crowdfunding</li><li>Être multicasquette dans le projet</li></ul></div>
