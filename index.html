@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio – ASSANI Maysane</title>
-<meta name="claude:search" content="Site portfolio personnel d'une étudiante en BUT Réseaux et Télécommunications, en plusieurs pages. Une page d'accueil présente le sommaire, et chaque titre mène à sa page : À propos de moi, Mes études, Mes projets et Contact, avec des liens pour aller et revenir. Fond bleu marine, cartes bleues arrondies, titres sable et sommaire bleu gris, titre calligraphié.">
+<meta name="claude:search" content="Site portfolio personnel d'une étudiante en BUT Réseaux et Télécommunications, en plusieurs pages. Une page d'accueil présente le sommaire, et chaque titre mène à sa page : À propos de moi, Mes études, Projets IUT (travaux pratiques réseaux), Autres projets, Compétences et Contact, avec des liens pour aller et revenir. Fond bleu marine, cartes bleues arrondies, titres sable et sommaire bleu gris, titre calligraphié.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
@@ -57,7 +57,7 @@ a{color:inherit}
 <header class="top"><div class="wrap">
   <a class="logo" href="#accueil">Maysane</a>
   <nav aria-label="Navigation principale">
-    <a href="#accueil">Accueil</a><a href="#apropos">À propos</a><a href="#etudes">Mes études</a><a href="#projets">Mes projets</a><a href="#contact">Contact</a>
+    <a href="#accueil">Accueil</a><a href="#apropos">À propos</a><a href="#etudes">Mes études</a><a href="#iut">Projets IUT</a><a href="#projets">Autres projets</a><a href="#competences">Compétences</a><a href="#contact">Contact</a>
   </nav>
 </div></header>
 
@@ -65,16 +65,28 @@ a{color:inherit}
 .hero{display:flex;flex-direction:column;flex:1}
 .hero-l{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:clamp(48px,6vw,90px) max(4vw,16px);min-height:calc(82vh - 62px)}
 .hero-txt{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hero-txt .cta{margin-top:22px}
 .tag{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--tan);color:var(--tan);border-radius:999px;padding:4px 16px;font-size:15px;letter-spacing:.02em;margin-bottom:18px}
 .hero-l .big{width:min(100%,640px);color:var(--tan);line-height:0;margin:0}
 .pf{display:block;width:100%;height:auto}
 .hero-l .name{font-size:clamp(24px,2.4vw,34px);color:var(--beige);margin:14px 0 0;line-height:1.5}
+.hl{font-size:clamp(24px,2.8vw,36px);line-height:1.3;color:var(--ink);max-width:24ch;margin:18px 0 0;text-wrap:balance}
+.hl em{font-style:italic;color:var(--tan)}
 .hero-l .sub{margin:14px 0 0;max-width:48ch;line-height:1.9}
 .orn{display:flex;align-items:center;gap:12px;color:var(--tan);margin-top:28px;width:min(100%,360px)}
 .orn::before,.orn::after{content:"";height:1px;background:var(--tan);flex:1;opacity:.7}
 .orn svg{width:18px;height:18px;fill:currentColor}
 .cta{margin-top:30px;display:inline-flex;align-items:center;gap:10px;background:var(--tan);color:var(--wine);text-decoration:none;border-radius:999px;padding:10px 26px;min-height:44px;font-size:17px;box-shadow:0 8px 20px rgba(0,0,0,.3);transition:transform .25s}
 .cta:hover{transform:translateY(-2px)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:6px}
+.cta.ghost{background:transparent;color:var(--tan);border:1px solid var(--tan);box-shadow:none}
+.seek{margin-top:30px;background:var(--card);border-radius:20px;padding:18px 28px 20px;max-width:620px;position:relative;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.seek::after{content:"";position:absolute;inset:7px;border:1px solid rgba(171,141,107,.45);border-radius:14px;pointer-events:none}
+.seek p{margin:0}
+.seek-t{color:var(--tan);font-size:15px;letter-spacing:.04em}
+.seek-m{font-size:clamp(18px,1.8vw,22px);color:var(--ink);line-height:1.5;margin-top:4px!important}
+.seek-m b{color:var(--tan);font-weight:500}
+.seek-s{font-size:15px;opacity:.8;margin-top:6px!important}
 .arch-wrap{position:relative;justify-self:center;width:min(100%,400px);aspect-ratio:3/4}
 .arch-wrap .blob{position:absolute;border-radius:50%}
 .arch-wrap .b1{width:70%;aspect-ratio:1;background:var(--card);right:-14%;top:-8%}
@@ -87,7 +99,7 @@ a{color:inherit}
 .hero-r{position:relative;overflow:hidden;background:var(--beige);color:var(--wine);padding:clamp(48px,6vw,86px) max(4vw,16px)}
 .som-m{margin:0 0 6px;font-size:clamp(37px,4.3vw,56px);text-align:center;line-height:1.2;color:var(--wine)}
 .som-sub{text-align:center;margin:0 0 clamp(28px,4vw,48px);color:var(--wine);opacity:.75}
-.toc{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,26px);max-width:1300px}
+.toc{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,26px);max-width:1300px}
 .toc a{display:flex;flex-direction:column;align-items:flex-start;gap:6px;height:100%;text-decoration:none;color:var(--wine);background:#dfe6ee;border-radius:20px;padding:26px 24px 28px;position:relative;box-shadow:0 10px 24px rgba(24,36,62,.15);transition:transform .25s,box-shadow .25s}
 .toc a::after{content:"";position:absolute;inset:8px;border:1px solid rgba(171,141,107,.45);border-radius:14px;pointer-events:none}
 .toc a:hover{transform:translateY(-6px);box-shadow:0 16px 30px rgba(24,36,62,.25)}
@@ -95,7 +107,16 @@ a{color:inherit}
 .toc b{font-weight:500;font-size:clamp(22px,2vw,28px);line-height:1.25}
 .toc small{font-size:16px;opacity:.8;line-height:1.5}
 .toc i{font-style:normal;margin-top:auto;padding-top:10px;color:var(--wine);opacity:.75;font-size:15px}
-@media(max-width:1000px){.toc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(184,198,215,.2);border-bottom:1px solid rgba(184,198,215,.2);background:#1c2a48}
+.kpi div{padding:26px 20px;text-align:center;border-right:1px solid rgba(184,198,215,.15)}.kpi div:last-child{border-right:0}
+.kpi b{display:block;font-size:clamp(32px,3.6vw,46px);font-weight:500;color:var(--tan);line-height:1.1}
+.kpi span{font-size:15px;opacity:.85}
+.bring{padding:clamp(48px,6vw,80px) max(3vw,14px)}
+.bring-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.bring .card h3{color:var(--tan);text-align:left;font-size:22px;margin-bottom:8px}.bring .card p{margin:0}
+@media(max-width:900px){.kpi,.bring-g{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi div:nth-child(2){border-right:0}}
+@media(max-width:480px){.bring-g{grid-template-columns:1fr}}
+@media(max-width:760px){.toc{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.hero-l{grid-template-columns:1fr;min-height:0}.hero-txt{align-items:center;text-align:center}.arch-wrap{width:min(80%,300px);margin-top:20px}}
 @media(max-width:480px){.toc{grid-template-columns:1fr}}
 </style>
@@ -105,7 +126,7 @@ a{color:inherit}
     <div class="hero-l">
     <span class="deco-c" style="width:520px;height:520px;left:-220px;top:-260px"></span><span class="deco-c" style="width:300px;height:300px;right:30%;bottom:-200px"></span>
     <div class="hero-txt">
-      <span class="tag">Portfolio · BUT R&amp;T 1re année</span>
+      <span class="tag">Bonjour, je suis Maysane</span>
       <h1 class="big"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-4 36 764 292" role="img" aria-label="Portfolio" class="pf"><defs><g id="pf-0">
 <path d="M 309.46 -190.85 C 309.26 -190.06 308.32 -189.71 306.64 -189.81 C 304.96 -189.91 302.63 -189.46 299.65 -188.46 C 295.89 -187.28 291.28 -185.20 285.82 -182.23 C 280.37 -179.26 276.17 -176.58 273.20 -174.20 C 276.56 -170.44 279.33 -165.88 281.51 -160.53 C 283.70 -155.17 284.79 -149.53 284.79 -143.59 C 284.79 -139.03 284.10 -134.12 282.71 -128.87 C 281.33 -123.62 279.05 -118.71 275.87 -114.15 C 269.13 -104.44 260.06 -96.96 248.67 -91.70 C 237.27 -86.45 226.03 -83.82 214.93 -83.82 C 212.95 -83.82 210.97 -83.92 208.98 -84.12 C 207.00 -84.32 204.62 -84.71 201.85 -85.31 C 200.46 -85.71 199.11 -86.31 197.82 -87.10 C 196.54 -87.89 196.30 -88.98 197.09 -90.37 C 198.28 -91.75 200.26 -91.75 203.04 -90.37 C 205.22 -89.18 206.90 -88.39 208.09 -88 C 209.28 -87.60 211.26 -87.40 214.04 -87.40 C 223.35 -87.40 232.42 -90.17 241.23 -95.71 C 250.05 -101.26 258.23 -109.59 265.76 -120.70 C 269.73 -126.44 272.55 -131.83 274.23 -136.89 C 275.92 -141.95 276.76 -146.66 276.76 -151.01 C 276.76 -155.57 276.11 -159.64 274.82 -163.20 C 273.54 -166.77 271.91 -169.55 269.93 -171.53 C 258.43 -162.81 247.92 -153.29 238.42 -142.98 C 228.91 -132.67 220.28 -122.67 212.56 -112.96 C 204.83 -103.25 197.69 -94.73 191.15 -87.40 C 176.28 -70.55 162.21 -56.87 148.93 -46.37 C 135.65 -35.87 123.01 -27.75 111.03 -22 C 99.03 -16.25 87.34 -12.08 75.95 -9.5 C 64.55 -6.92 53.21 -5.04 41.92 -3.85 C 55.78 -1.28 69.60 1.14 83.37 3.42 C 97.15 5.70 108.89 6.84 118.60 6.84 C 128.72 6.84 138.28 5.15 147.29 1.78 C 156.31 -1.58 164 -7.52 170.34 -16.04 C 171.33 -17.24 172.02 -17.74 172.42 -17.54 C 173.21 -17.34 173.45 -16.60 173.15 -15.31 C 172.86 -14.01 172.51 -12.78 172.12 -11.59 C 168.56 -0.5 162.66 9.06 154.43 17.09 C 146.20 25.12 136.78 31.21 126.18 35.37 C 115.59 39.53 104.84 41.62 93.93 41.62 C 78.28 41.62 64.55 37.85 52.76 30.32 C 40.97 22.79 32.89 12.09 28.53 -1.78 C 24.96 -1.38 20.66 -0.49 15.60 0.89 C 10.55 2.27 5.20 3.61 -0.43 4.90 C -6.09 6.19 -11.69 6.84 -17.25 6.84 C -24.76 6.84 -28.53 5.35 -28.53 2.37 C -28.53 -0.19 -27.04 -2.17 -24.07 -3.56 C -21.10 -4.94 -17.53 -5.89 -13.37 -6.39 C -9.21 -6.89 -5.35 -7.14 -1.78 -7.14 C 7.53 -7.14 17.23 -6.84 27.34 -6.25 C 26.55 -9.61 25.95 -13.12 25.56 -16.79 C 25.16 -20.46 24.96 -24.37 24.96 -28.53 C 25.16 -47.36 29.27 -66.48 37.29 -85.90 C 45.32 -105.33 58.06 -123.56 75.51 -140.60 C 86.21 -151.11 98.54 -160.67 112.51 -169.29 C 126.49 -177.92 141.70 -184.75 158.15 -189.81 C 174.60 -194.86 191.84 -197.39 209.87 -197.39 C 221.17 -197.39 230.78 -196.30 238.71 -194.12 C 246.64 -191.94 253.13 -189.36 258.18 -186.39 C 263.23 -183.42 267.05 -180.64 269.64 -178.07 C 273.20 -180.45 277.60 -182.92 282.85 -185.5 C 288.10 -188.08 293.01 -189.96 297.57 -191.15 C 300.34 -191.94 303.07 -192.34 305.75 -192.34 C 308.42 -192.34 309.66 -191.84 309.46 -190.85 Z M 266.06 -175.98 C 261.70 -179.95 255.16 -183.71 246.43 -187.28 C 237.71 -190.85 226.32 -192.64 212.26 -192.64 C 196.39 -192.64 180.78 -190.16 165.42 -185.20 C 150.06 -180.25 135.55 -173.31 121.87 -164.39 C 108.20 -155.47 95.62 -145.07 84.12 -133.18 C 66.88 -115.34 53.60 -97.64 44.29 -80.10 C 34.98 -62.57 30.12 -45.38 29.73 -28.53 C 29.53 -24.37 29.63 -20.46 30.03 -16.79 C 30.42 -13.12 31.11 -9.61 32.10 -6.25 C 57.47 -7.83 81.59 -15.95 104.48 -30.62 C 127.37 -45.28 149.92 -64.61 172.12 -88.59 C 186.78 -104.44 201.89 -120.25 217.45 -136 C 233.01 -151.75 249.21 -165.08 266.06 -175.98 Z M 167.37 -7.73 C 164 -4.16 160.12 -0.69 155.76 2.67 C 151.41 6.04 146.00 8.76 139.56 10.84 C 133.12 12.92 124.95 13.96 115.04 13.96 C 107.31 13.96 99.78 13.42 92.45 12.32 C 85.11 11.24 77.09 9.50 68.37 7.12 C 59.65 4.75 49.14 1.67 36.85 -2.07 C 35.07 -2.47 33.89 -2.57 33.29 -2.37 C 37.64 11.10 45.57 21.06 57.07 27.5 C 68.57 33.93 80.96 37.15 94.23 37.15 C 108.30 37.15 122.03 33.39 135.40 25.85 C 148.78 18.32 159.44 7.12 167.37 -7.73 Z M 167.37 -7.73 "/>
 </g><g id="pf-1">
@@ -122,19 +143,42 @@ a{color:inherit}
 <path d="M 89.18 -110.89 C 89.18 -108.70 88.34 -106.76 86.65 -105.07 C 84.96 -103.39 83.03 -102.56 80.85 -102.56 C 78.67 -102.56 76.69 -103.39 74.90 -105.07 C 73.12 -106.76 72.23 -108.70 72.23 -110.89 C 72.23 -113.06 73.12 -114.99 74.90 -116.67 C 76.69 -118.35 78.67 -119.20 80.85 -119.20 C 83.03 -119.20 84.96 -118.35 86.65 -116.67 C 88.34 -114.99 89.18 -113.06 89.18 -110.89 Z M 68.67 -86.21 C 60.14 -78.48 51.82 -70.70 43.70 -62.87 C 35.57 -55.03 28.28 -47.75 21.84 -41.01 C 15.40 -34.28 10.40 -28.83 6.84 -24.67 C 3.26 -20.31 0.39 -16.50 -1.78 -13.23 C -3.95 -9.96 -5.04 -7.23 -5.04 -5.04 C -5.04 -3.06 -3.95 -2.07 -1.78 -2.07 C 0.39 -2.07 3.06 -2.86 6.23 -4.45 C 9.41 -6.04 12.73 -7.92 16.20 -10.10 C 19.67 -12.28 22.59 -14.26 24.96 -16.04 C 28.34 -18.62 32.00 -21.55 35.96 -24.82 C 39.93 -28.09 43.70 -31.21 47.26 -34.18 C 50.83 -37.15 53.61 -39.53 55.59 -41.32 C 57.57 -43.30 59.05 -43.70 60.04 -42.51 C 60.83 -41.72 60.44 -40.62 58.85 -39.23 C 56.48 -37.05 53.26 -34.23 49.20 -30.76 C 45.14 -27.29 41.12 -23.92 37.15 -20.65 C 33.19 -17.38 30.02 -14.85 27.64 -13.07 C 22.89 -9.51 17.48 -6 11.43 -2.53 C 5.39 0.93 -0.09 2.67 -5.04 2.67 C -11.98 2.67 -15.45 -0.5 -15.45 -6.84 C -15.45 -11.39 -13.46 -16.94 -9.5 -23.48 C -5.53 -30.02 -0.19 -36.86 6.54 -44 C 10.50 -47.95 15.30 -52.61 20.95 -57.96 C 26.60 -63.32 32.25 -68.32 37.90 -72.98 C 43.55 -77.64 48.35 -81.05 52.32 -83.23 C 54.50 -84.42 57.27 -85.26 60.64 -85.76 C 64.01 -86.26 66.69 -86.41 68.67 -86.21 Z M 68.67 -86.21 "/>
 </g></defs><g fill="currentColor"><use xlink:href="#pf-0" x="30.43" y="237.73"/><use xlink:href="#pf-1" x="242.68" y="237.73"/><use xlink:href="#pf-2" x="317.00" y="237.73"/><use xlink:href="#pf-3" x="391.31" y="237.73"/><use xlink:href="#pf-4" x="443.33" y="237.73"/><use xlink:href="#pf-1" x="494.17" y="237.73"/><use xlink:href="#pf-5" x="570.86" y="237.73"/><use xlink:href="#pf-6" x="620.51" y="237.73"/><use xlink:href="#pf-1" x="671.04" y="237.73"/></g></svg></h1>
       <p class="name">ASSANI Maysane</p>
-      <p class="sub">Étudiante en BUT Réseaux et Télécommunications à l'IUT de La Réunion</p>
+      <p class="hl">Future technicienne <em>réseaux et télécoms</em>, prête à apprendre sur le terrain.</p>
+      <p class="sub">Étudiante en 1re année de BUT Réseaux et Télécommunications à l'IUT de La Réunion</p>
       <div class="orn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
-      <a class="cta" href="#apropos">Découvrir mon parcours →</a>
+      <div class="seek">
+        <p class="seek-t">Je recherche</p>
+        <p class="seek-m">Un <b>stage ou une alternance</b> en réseaux, télécommunications ou cybersécurité pour l'année 2027</p>
+        <p class="seek-s">Dates et rythme à venir : n'hésitez pas à me contacter pour en parler</p>
+      </div>
+      <div class="ctas"><a class="cta" href="#apropos">Découvrir mon parcours →</a><a class="cta ghost" href="#contact">Me contacter</a></div>
     </div>
   </div>
+    <div class="kpi" id="chiffres">
+      <div><b>9</b><span>TP et SAÉ documentés</span></div>
+      <div><b>9 mois</b><span>de Préparation Militaire Marine</span></div>
+      <div><b>1</b><span>site web en ligne</span></div>
+      <div><b>4</b><span>langues parlées</span></div>
+    </div>
+    <div class="bring">
+      <h2>Ce que je peux apporter</h2>
+      <div class="bring-g">
+        <div class="card"><h3>Réseau local</h3><p>Configurer des commutateurs Cisco, des VLAN, du routage inter-VLAN et le Spanning Tree, puis vérifier par des tests.</p></div>
+        <div class="card"><h3>Rigueur et discipline</h3><p>Neuf mois de Préparation Militaire Marine, brevet obtenu avec la mention Très Bien.</p></div>
+        <div class="card"><h3>Documentation</h3><p>Un compte rendu clair pour chaque TP : configurations, tests, captures et analyse des résultats.</p></div>
+        <div class="card"><h3>Communication</h3><p>Je parle français et shimaoré (langues maternelles), ainsi que l'anglais et l'espagnol.</p></div>
+      </div>
+    </div>
     <div class="hero-r">
       <p class="som-m">Sommaire</p>
       <p class="som-sub">Cliquez sur une partie pour la découvrir</p>
       <ol class="toc">
-        <li><a href="#apropos"><span>1</span><b>À propos de moi</b><small>Mes passions et mes engagements</small><i>Voir la page →</i></a></li>
-        <li><a href="#etudes"><span>2</span><b>Mes études</b><small>Mon parcours et mes diplômes</small><i>Voir la page →</i></a></li>
-        <li><a href="#projets"><span>3</span><b>Mes projets</b><small>Henné, site web, voyage à Maurice</small><i>Voir la page →</i></a></li>
-        <li><a href="#contact"><span>4</span><b>Contact</b><small>M'écrire un message</small><i>Voir la page →</i></a></li>
+        <li><a href="#apropos"><span>1</span><b>À propos de moi</b><small>Qui je suis, mes engagements et mes passions</small><i>Voir la page →</i></a></li>
+        <li><a href="#etudes"><span>2</span><b>Mes études</b><small>BUT R&amp;T, bac, PMM, PSC1 et brevet</small><i>Voir la page →</i></a></li>
+        <li><a href="#iut"><span>3</span><b>Mes projets IUT</b><small>Réseaux, cybersécurité, systèmes, transmission</small><i>Voir la page →</i></a></li>
+        <li><a href="#projets"><span>4</span><b>Autres projets</b><small>Site web de présentation de produits</small><i>Voir la page →</i></a></li>
+        <li><a href="#competences"><span>5</span><b>Compétences</b><small>Réseaux, systèmes, développement, langues</small><i>Voir la page →</i></a></li>
+        <li><a href="#contact"><span>6</span><b>Contact</b><small>M'écrire un message</small><i>Voir la page →</i></a></li>
       </ol>
     </div>
   </div>
@@ -151,32 +195,55 @@ a{color:inherit}
 .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .pics figure{margin:0}.pics .photo{aspect-ratio:3/4}
 .pics figcaption{font-size:15px;text-align:center;margin-top:6px}
-@media(max-width:760px){.about{grid-template-columns:1fr}}
+.intro-me{margin:0 0 28px}
+.about{align-items:stretch}.about-r{display:flex;flex-direction:column;gap:24px}
+.intro-me p{margin:0 0 10px;font-size:18px;line-height:1.75}.intro-me p:last-child{margin:0}
+.eng{display:grid;gap:14px}.eng p{margin:0}.eng .lbl{color:var(--tan);font-weight:500}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.gal2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;flex:1 1 0}
+.gal2 .photo{position:relative;min-height:170px;height:100%}
+.gal2 .photo img{position:absolute;inset:7px;width:calc(100% - 14px);height:calc(100% - 14px)}
+.gal .photo{aspect-ratio:3/4}.gal .g-wide{grid-column:span 2;aspect-ratio:auto}
+@media(max-width:760px){.about{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal2 .photo{min-height:220px}}
 </style>
 <section class="page band" id="p-apropos" data-page="apropos"><div class="wrap">
   <h2>À propos de moi</h2>
+  <div class="card intro-me">
+    <h3>Qui suis-je ?</h3>
+    <p>Je m'appelle Maysane, j'ai 18 ans et je suis en 1re année de BUT Réseaux et Télécommunications à l'IUT de La Réunion. Après un bac général avec les spécialités mathématiques et NSI au lycée Jean Hinglo, j'ai choisi cette formation grâce à ma Préparation Militaire Marine : c'est elle qui m'a fait découvrir les métiers liés aux réseaux et aux télécommunications.</p>
+    <p>Aujourd'hui, je m'intéresse tout particulièrement aux réseaux et à la cybersécurité, et je recherche un stage ou une alternance dans ces domaines pour l'année 2027.</p>
+  </div>
   <div class="about">
-    <div class="about-l">
-      <div class="card">
-        <h3>Mes passions</h3>
-        <ul><li>Le dessin</li><li>Apprendre de nouvelles langues</li><li>Développer de nouvelles compétences</li></ul>
-      </div>
-      <div class="pics">
-        <figure><div class="photo"><img src="img/drapeaux.jpg" alt="Rue décorée de drapeaux du monde entier"></div></figure>
-        <figure><div class="photo"><img src="img/dessin-hibou.jpg" alt="Dessin au crayon d'un hibou"></div></figure>
-        <figure><div class="photo"><img src="img/dessin-dino.jpg" alt="Dessin au crayon d'un dinosaure"></div></figure>
-      </div>
-    </div>
     <div class="card">
-      <h3>Engagements personnels</h3>
-      <ul>
-        <li>J'ai fait une Préparation Militaire Marine dans le cadre de ma mission d'intérêt général du Service national universel.</li>
-        <li>Membre d'associations culturelles</li>
-        <li>Membre de classes défense</li>
-        <li>Compétitions d'escalade et de bloc</li>
-        <li>Cérémonies militaires</li>
-      </ul>
+      <h3>Mes engagements</h3>
+      <div class="eng">
+        <div><p class="lbl">Préparation Militaire Marine · 2024-2025</p><p>Réalisée à la base navale de Port des Galets, de septembre 2024 à mai 2025, dans le cadre de ma mission d'intérêt général du Service national universel. Elle m'a fait découvrir les métiers des réseaux et des télécommunications, et m'a donné envie de m'orienter vers le BUT R&amp;T. Brevet obtenu avec la mention Très Bien.</p></div>
+        <div><p class="lbl">Service national universel · 2024</p><p>Séjour de cohésion du 22 avril au 4 mai 2024 au centre Jacques Tessier, à La Saline-les-Bains : phase 1 du SNU validée.</p></div>
+        <div><p class="lbl">Classe défense</p><p>Membre d'une classe défense en 3e et en seconde.</p></div>
+        <div><p class="lbl">Cérémonies militaires</p><p>Participation à des cérémonies militaires.</p></div>
+        <div><p class="lbl">Association culturelle</p><p>Membre de l'association culturelle Madrasati Awaliyah.</p></div>
+      </div>
     </div>
+    <div class="about-r">
+    <div class="card">
+      <h3>Mes passions</h3>
+      <div class="eng">
+        <div><p class="lbl">Les langues</p><p>Français et shimaoré (langues maternelles), anglais et espagnol.</p></div>
+        <div><p class="lbl">Le henné</p><p>Je réalise des motifs au henné, une pratique qui demande de la patience et de la précision.</p></div>
+        <div><p class="lbl">Le dessin</p><p>Je dessine au crayon.</p></div>
+        <div><p class="lbl">L'escalade</p><p>Je pratique l'escalade et le bloc, en compétition.</p></div>
+      </div>
+    </div>
+      <div class="gal2">
+        <div class="photo"><img src="img/henna-3.jpg" alt="Avant-bras décoré d'une liane au henné"></div>
+        <div class="photo"><img src="img/henna-4.jpg" alt="Main avec un motif géométrique au henné"></div>
+      </div>
+    </div>
+  </div>
+  <div class="gal">
+    <div class="photo g-wide"><img src="img/henna-1.jpg" alt="Main ornée d'un grand motif floral au henné"></div>
+    <div class="photo"><img src="img/dessin-hibou.jpg" alt="Dessin au crayon d'un hibou"></div>
+    <div class="photo"><img src="img/dessin-dino.jpg" alt="Dessin au crayon d'un dinosaure"></div>
   </div>
   <nav class="pn" aria-label="Pages">
     <a href="#accueil">← Retour au sommaire</a>
@@ -191,23 +258,25 @@ a{color:inherit}
 .studies .lbl{color:var(--beige);font-size:24px}
 .studies ul{text-align:left;display:inline-block;margin:6px auto 0}
 @media(max-width:760px){.studies{grid-template-columns:1fr}}
+.tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.tl>.card:first-child{grid-column:1/-1}
+.tl .card p{margin:0}.tl .lbl{color:var(--tan);font-size:22px;font-weight:500;margin:6px 0 4px!important}
+.yr{display:inline-block;background:var(--tan);color:var(--wine);border-radius:999px;padding:2px 14px;font-size:15px}
+@media(max-width:760px){.tl{grid-template-columns:1fr}}
 </style>
 <section class="page band" id="p-etudes" data-page="etudes"><div class="wrap">
   <h2>Mes études</h2>
-  <div class="studies">
-    <div class="studies-l">
-      <div class="card"><p class="lbl">Études en cours</p><p>BUT Réseaux et Télécommunications<br>IUT de La Réunion</p></div>
-      <div class="card"><p class="lbl">Baccalauréat</p><p>Bac général, spécialités Mathématiques et Numérique et Sciences Informatiques</p></div>
-    </div>
-    <div class="card">
-      <h3>Mes diplômes</h3>
-      <div><ul><li>Baccalauréat général</li><li>Préparation Militaire Marine</li><li>Diplôme national du brevet</li></ul></div>
-    </div>
+  <div class="tl">
+    <div class="card"><span class="yr">2026 – aujourd'hui</span><p class="lbl">BUT Réseaux et Télécommunications</p><p>1re année · IUT de La Réunion</p></div>
+    <div class="card"><span class="yr">2026</span><p class="lbl">Baccalauréat général</p><p>Spécialités mathématiques et Numérique et Sciences Informatiques (NSI)<br>Lycée Jean Hinglo, Le Port</p></div>
+    <div class="card"><span class="yr">2024 – 2025</span><p class="lbl">Préparation Militaire Marine</p><p>Formation complémentaire de 9 mois avec la Marine nationale, base navale de Port des Galets<br>Brevet obtenu avec la mention Très Bien</p></div>
+    <div class="card"><span class="yr">2024</span><p class="lbl">Certificat de citoyen sauveteur (PSC1)</p><p>Formation aux premiers secours, délivrée par la Marine nationale</p></div>
+    <div class="card"><span class="yr">2023</span><p class="lbl">Diplôme national du brevet</p><p>Série générale, mention Très Bien</p></div>
   </div>
   <nav class="pn" aria-label="Pages">
     <a href="#apropos">← À propos de moi</a>
     <a href="#accueil">Sommaire</a>
-    <a href="#projets">Mes projets →</a>
+    <a href="#iut">Projets IUT →</a>
   </nav>
 </div></section>
 
@@ -217,8 +286,9 @@ a{color:inherit}
 .jump a:hover{background:var(--tan);color:var(--wine)}
 .proj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 32px;align-items:start;margin-bottom:clamp(90px,11vw,150px)}
 .proj.rev .proj-pic{order:2}
+.center-badges{grid-column:1/-1;display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin:-14px 0 6px}
 .proj h3{grid-column:1/-1;margin-top:0;padding-bottom:clamp(10px,1.6vw,18px);font-size:clamp(30px,3.1vw,40px);text-align:center;margin-bottom:8px}
-.proj-txt>.card:first-of-type{text-align:center}
+.proj-txt .card a{color:var(--tan);text-underline-offset:4px}
 .proj-txt{display:grid;gap:18px}
 .proj.solo{grid-template-columns:minmax(0,1fr)}
 .proj.solo .proj-txt{width:min(100%,760px);justify-self:center;text-align:center}
@@ -241,44 +311,201 @@ a{color:inherit}
 @media(max-width:760px){.proj,.proj.site{grid-template-columns:1fr}.proj.rev .proj-pic{order:0}}
 </style>
 <section class="page band" id="p-projets" data-page="projets"><div class="wrap">
-  <h2>Mes projets</h2>
-  <div class="jump"><a href="#henne">Henné</a><a href="#site">Site produit</a><a href="#maurice">Maurice</a></div>
-
-  <article class="proj" id="henne">
-    <h3>Mon projet henné</h3>
-    <div class="proj-pic henna">
-      <div class="photo"><img src="img/henna-1.jpg" alt="Main ornée d'un grand motif floral au henné"></div>
-      <div class="photo"><img src="img/henna-2.jpg" alt="Deux mains avec des motifs fins au henné"></div>
-      <div class="photo"><img src="img/henna-3.jpg" alt="Avant-bras décoré d'une liane au henné"></div>
-      <div class="photo"><img src="img/henna-4.jpg" alt="Main avec un motif géométrique au henné"></div>
-    </div>
-    <div class="proj-txt">
-      <div class="card"><p>Me lancer en tant que hennaya, artiste indépendante.</p></div>
-      <div class="card"><p class="lbl">Compétences développées</p><ul><li>L'autonomie</li><li>La patience</li><li>La précision</li></ul></div>
-    </div>
-  </article>
-
-  <article class="proj rev site" id="site">
-    <h3>Un site de présentation de produit</h3>
+  <h2>Autres projets</h2>
+  <article class="proj rev site" id="site" style="margin-bottom:0">
+    <h3>Un site de présentation de produits</h3>
+    <p class="center-badges"><span class="badge">En ligne</span> <span class="tags"><i>HTML</i><i>CSS</i><i>alwaysdata</i></span></p>
     <div class="proj-pic shots">
       <a class="photo shot-link" href="https://maysane.alwaysdata.net/" target="_blank" rel="noopener" title="Visiter le site SFCV"><img src="img/site-1.jpg" alt="Capture du site SFCV : tableau de caves à vin"></a>
       <p class="zoom-hint">Cliquez sur la capture pour visiter le site : <a href="https://maysane.alwaysdata.net/" target="_blank" rel="noopener">SFCV, Spécialiste Français n°1 des Caves à Vin</a></p>
     </div>
     <div class="proj-txt">
-      <div class="card"><p>Création d'un site lors d'un exercice en classe au lycée.</p></div>
-      <div class="card"><p class="lbl">Compétences développées</p><ul><li>Développer en HTML et CSS</li><li>La rigueur</li></ul></div>
+      <div class="card"><p class="lbl">Contexte</p><p>Exercice réalisé en classe au lycée.</p></div>
+      <div class="card"><p class="lbl">Objectif</p><p>Créer un site web qui présente une gamme de produits (des caves à vin) avec leurs caractéristiques techniques.</p></div>
+      <div class="card"><p class="lbl">Outils utilisés</p><p>HTML, CSS, hébergement alwaysdata</p></div>
+      <div class="card"><p class="lbl">Résultat</p><p>Un site en ligne, consultable à l'adresse <a href="https://maysane.alwaysdata.net/" target="_blank" rel="noopener">maysane.alwaysdata.net</a>.</p></div>
+      <div class="card"><p class="lbl">Ce que j'en retiens</p><ul><li>Structurer des pages web en HTML</li><li>Mettre en forme un site avec CSS</li><li>Présenter des caractéristiques techniques dans des tableaux</li><li>Mettre un site en ligne chez un hébergeur</li><li>Travailler avec rigueur</li></ul></div>
     </div>
   </article>
+  <nav class="pn" aria-label="Pages">
+    <a href="#iut">← Projets IUT</a>
+    <a href="#accueil">Sommaire</a>
+    <a href="#competences">Compétences →</a>
+  </nav>
+</div></section>
 
-  <article class="proj solo" id="maurice" style="margin-bottom:0">
-    <h3>Un voyage à Maurice</h3>
+<style>
+.intro-iut{max-width:900px;margin:0 auto;text-align:center}
+.intro-iut p{margin:0}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.chips span{border:1px solid var(--tan);color:var(--tan);border-radius:999px;padding:2px 14px;font-size:15px}
+.tpn{display:inline-grid;place-items:center;background:var(--tan);color:var(--wine);border-radius:999px;font-size:.42em;padding:4px 14px;margin-right:14px;vertical-align:middle;letter-spacing:.03em}
+.tp .photo.shot{background:#fff}
+.tp .photo.shot img{object-fit:contain;aspect-ratio:auto;height:auto}
+.tp .proj-pic{display:grid;gap:18px}
+.tp .card .lbl{margin-bottom:6px}
+.tp .card ul{margin:0}
+@media(min-width:761px){
+.tp,.proj.site{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:"h h" "pic c1" "pic c2" "pic c3" "c4 c5";align-items:stretch;gap:20px 28px}
+.proj.site{grid-template-areas:"h h" "b b" "pic c1" "pic c2" "pic c3" "c4 c5"}
+.tp>.proj-txt,.proj.site>.proj-txt{display:contents}
+.tp>h3,.proj.site>h3{grid-area:h}
+.proj.site>.center-badges{grid-area:b;margin:-10px 0 4px}
+.tp>.proj-pic,.proj.site>.proj-pic{grid-area:pic;align-self:start;margin-top:0}
+.tp .proj-txt>.card:nth-child(1),.proj.site .proj-txt>.card:nth-child(1){grid-area:c1}
+.tp .proj-txt>.card:nth-child(2),.proj.site .proj-txt>.card:nth-child(2){grid-area:c2}
+.tp .proj-txt>.card:nth-child(3),.proj.site .proj-txt>.card:nth-child(3){grid-area:c3}
+.tp .proj-txt>.card:nth-child(4),.proj.site .proj-txt>.card:nth-child(4){grid-area:c4}
+.tp .proj-txt>.card:nth-child(5),.proj.site .proj-txt>.card:nth-child(5){grid-area:c5}
+.proj.site .shots .photo:first-child{transform:none}
+.tp>.proj-pic:has(> .photo:only-child){align-self:stretch}
+.tp .proj-pic>.photo.shot:only-child{height:100%;display:flex;align-items:center;justify-content:center}
+}
+.grp{color:var(--tan);font-size:clamp(22px,2.4vw,30px);text-align:center;margin:0 0 clamp(28px,4vw,44px);display:flex;align-items:center;gap:16px}
+.grp::before,.grp::after{content:"";flex:1;height:1px;background:rgba(171,141,107,.5)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:28px 0 clamp(64px,9vw,110px)}
+.pcard{position:relative;display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink);background:var(--card);border-radius:20px;padding:22px;box-shadow:0 10px 24px rgba(0,0,0,.3);transition:transform .25s}
+.pcard:hover{transform:translateY(-5px)}
+.pcard::after{content:"";position:absolute;inset:8px;border:1px solid rgba(184,198,215,.16);border-radius:14px;pointer-events:none}
+.badge{align-self:flex-start;background:var(--tan);color:var(--wine);border-radius:999px;padding:2px 12px;font-size:14px}
+.pcard b{font-weight:500;font-size:20px;line-height:1.3;color:var(--beige)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags i{font-style:normal;font-size:13px;border:1px solid rgba(184,198,215,.4);border-radius:999px;padding:1px 10px}
+.more{margin-top:auto;color:var(--tan);font-size:15px}
+@media(max-width:1000px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.pgrid{grid-template-columns:1fr}}
+</style>
+<section class="page band" id="p-iut" data-page="iut"><div class="wrap">
+  <h2>Mes projets IUT</h2>
+  <div class="card intro-iut">
+    <p class="lbl">BUT Réseaux et Télécommunications · 1re année</p>
+    <p>Une sélection de mes travaux pratiques et SAÉ : réseaux locaux, analyse de protocoles, cybersécurité, systèmes Linux et Windows, Raspberry Pi et transmission. Pour chacun, j'ai rédigé un compte rendu avec mes configurations, mes tests et mes captures.</p>
+    <div class="chips"><span>Cisco IOS</span><span>Packet Tracer</span><span>Wireshark</span><span>Kali Linux</span><span>Scapy</span><span>Debian</span><span>Raspberry Pi</span><span>PowerShell</span><span>Oscilloscope</span></div>
+  </div>
+  <div class="pgrid"><a class="pcard" href="#tp1"><span class="badge">R1.03 · TP1</span><b>Configurer et sécuriser un commutateur</b><span class="tags"><i>Cisco 2960</i><i>Cisco IOS</i></span><span class="more">Voir le détail →</span></a><a class="pcard" href="#tp2"><span class="badge">R1.03 · TP2</span><b>Segmenter un réseau avec des VLAN</b><span class="tags"><i>VLAN</i><i>Trunk 802.1Q</i></span><span class="more">Voir le détail →</span></a><a class="pcard" href="#tp3"><span class="badge">R1.03 · TP3</span><b>Faire communiquer des VLAN</b><span class="tags"><i>Routeur</i><i>SVI</i></span><span class="more">Voir le détail →</span></a><a class="pcard" href="#tp4"><span class="badge">R1.03 · TP4</span><b>Assurer la redondance avec STP</b><span class="tags"><i>Spanning Tree</i><i>BPDU Guard</i></span><span class="more">Voir le détail →</span></a><a class="pcard" href="#arp"><span class="badge">R1.02 · Cybersécurité</span><b>Comprendre une attaque de l'homme du milieu</b><span class="tags"><i>Kali Linux</i><i>Scapy</i><i>Wireshark</i></span><span class="more">Voir le détail →</span></a><a class="pcard" href="#wireshark"><span class="badge">R1.02 · TP1 à TP3</span><b>Analyser des protocoles avec Wireshark</b><span class="tags"><i>ARP</i><i>ICMP</i><i>TCP / UDP</i></span><span class="more">Voir le détail →</span></a><a class="pcard" href="#rpi"><span class="badge">SAÉ 1.02</span><b>Configurer une Raspberry Pi et un serveur DHCP</b><span class="tags"><i>Raspberry Pi</i><i>DHCP</i><i>mDNS</i></span><span class="more">Voir le détail →</span></a><a class="pcard" href="#droits"><span class="badge">R1.08</span><b>Gérer les droits d'accès Linux et Windows</b><span class="tags"><i>Linux</i><i>PowerShell</i><i>ACL</i></span><span class="more">Voir le détail →</span></a><a class="pcard" href="#paire"><span class="badge">R1.05 · en trinôme</span><b>Mesurer les propriétés d'une paire torsadée</b><span class="tags"><i>Oscilloscope</i><i>Atténuation</i></span><span class="more">Voir le détail →</span></a></div>
+
+  <p class="grp">Réseaux locaux · R1.03</p>
+  <article class="proj tp" id="tp1">
+    <h3><span class="tpn">TP1</span>Configurer et sécuriser un commutateur Ethernet</h3>
+    <div class="proj-pic"><div class="photo shot"><img src="img/tp1-config.png" alt="Terminal : commande show running-config sur le commutateur"></div></div>
     <div class="proj-txt">
-      <div class="card"><p>Organisation d'un projet de voyage associatif à Maurice.</p></div>
-      <div class="card"><p class="lbl">Compétences développées</p><ul><li>Le travail d'équipe</li><li>Mettre en place un crowdfunding</li><li>Être multicasquette dans le projet</li></ul></div>
+      <div class="card"><p class="lbl">Contexte</p><p>Travaux pratiques de la ressource R1.03, BUT R&amp;T 1re année, IUT de La Réunion</p></div>
+      <div class="card"><p class="lbl">Objectif</p><p>Prendre en main un commutateur Cisco Catalyst 2960, de la connexion console jusqu'à une configuration de base sécurisée.</p></div>
+      <div class="card"><p class="lbl">Outils utilisés</p><p>Commutateur Cisco Catalyst 2960, câble console, Cisco IOS, PC Ubuntu</p></div>
+      <div class="card"><p class="lbl">Ce que j'ai réalisé</p><ul><li>Connexion au commutateur par le port console (liaison série)</li><li>Réinitialisation et analyse de la configuration par défaut (<code>show running-config</code>, <code>show version</code>)</li><li>Configuration de base : nom, mots de passe, lignes console et VTY</li><li>Durcissement : chiffrement des mots de passe et constat des limites du chiffrement de type 7</li><li>Adressage IP du commutateur pour l'administration à distance</li></ul></div>
+      <div class="card"><p class="lbl">Ce que j'en retiens</p><ul><li>Utiliser l'interface en ligne de commande Cisco IOS</li><li>Sécuriser l'accès à un équipement réseau</li><li>Lire et interpréter une configuration</li><li>Rédiger un compte rendu technique</li></ul></div>
+    </div>
+  </article>
+  <article class="proj tp" id="tp2">
+    <h3><span class="tpn">TP2</span>Configurer des VLAN sur deux commutateurs</h3>
+    <div class="proj-pic"><div class="photo shot"><img src="img/tp2-vlan.png" alt="Topologie Packet Tracer : deux commutateurs et six PC"></div></div>
+    <div class="proj-txt">
+      <div class="card"><p class="lbl">Contexte</p><p>Travaux pratiques de la ressource R1.03, BUT R&amp;T 1re année, IUT de La Réunion</p></div>
+      <div class="card"><p class="lbl">Objectif</p><p>Segmenter un réseau local en plusieurs réseaux virtuels (VLAN) répartis sur deux commutateurs reliés entre eux.</p></div>
+      <div class="card"><p class="lbl">Outils utilisés</p><p>Cisco Packet Tracer, commutateurs Cisco 2960, Cisco IOS</p></div>
+      <div class="card"><p class="lbl">Ce que j'ai réalisé</p><ul><li>Mise en place du lab : deux commutateurs SW1 et SW2, six PC</li><li>Création des VLAN 10, 20 et 30, et d'un VLAN 99 de gestion</li><li>Affectation des ports aux VLAN et désactivation des ports inutilisés</li><li>Configuration du lien trunk et du VLAN natif entre les commutateurs</li><li>Tests de connectivité : les PC d'un même VLAN communiquent, ceux de VLAN différents non, faute de routage</li></ul></div>
+      <div class="card"><p class="lbl">Ce que j'en retiens</p><ul><li>Concevoir une segmentation en VLAN</li><li>Configurer des liens trunk (802.1Q)</li><li>Vérifier une configuration par des tests ping</li><li>Isoler des flux pour mieux sécuriser un réseau</li></ul></div>
+    </div>
+  </article>
+  <article class="proj tp" id="tp3">
+    <h3><span class="tpn">TP3</span>Mettre en place le routage inter-VLAN</h3>
+    <div class="proj-pic"><div class="photo shot"><img src="img/tp3-routage.png" alt="Topologie Packet Tracer : routeur relié à un commutateur et quatre PC"></div></div>
+    <div class="proj-txt">
+      <div class="card"><p class="lbl">Contexte</p><p>Travaux pratiques de la ressource R1.03, BUT R&amp;T 1re année, IUT de La Réunion</p></div>
+      <div class="card"><p class="lbl">Objectif</p><p>Faire communiquer des VLAN différents en comparant trois méthodes de routage.</p></div>
+      <div class="card"><p class="lbl">Outils utilisés</p><p>Cisco Packet Tracer, routeur Cisco, commutateur multicouche, Cisco IOS</p></div>
+      <div class="card"><p class="lbl">Ce que j'ai réalisé</p><ul><li>Routage par interface : un port du routeur par VLAN, avec passerelles par défaut sur les PC</li><li>« Router on a stick » : un seul lien trunk et des sous-interfaces sur le routeur</li><li>Commutateur multicouche : port routé, interfaces SVI et activation de <code>ip routing</code></li><li>Analyse des tables de routage (<code>show ip route</code>) et tests de bout en bout</li></ul></div>
+      <div class="card"><p class="lbl">Ce que j'en retiens</p><ul><li>Comprendre le rôle de la passerelle par défaut</li><li>Configurer un routeur et des sous-interfaces</li><li>Choisir une architecture de routage adaptée</li><li>Lire et analyser une table de routage</li></ul></div>
+    </div>
+  </article>
+  <article class="proj tp" id="tp4">
+    <h3><span class="tpn">TP4</span>Assurer la redondance avec le Spanning Tree (STP)</h3>
+    <div class="proj-pic"><div class="photo shot"><img src="img/tp4-stp.png" alt="Topologie Packet Tracer : trois commutateurs en boucle et trois PC"></div><div class="photo shot"><img src="img/tp4-cli.png" alt="Résultat de la commande show spanning-tree sur SW1"></div></div>
+    <div class="proj-txt">
+      <div class="card"><p class="lbl">Contexte</p><p>Travaux pratiques de la ressource R1.03, BUT R&amp;T 1re année, IUT de La Réunion</p></div>
+      <div class="card"><p class="lbl">Objectif</p><p>Comprendre comment STP évite les boucles dans un réseau commuté redondant, et le maîtriser.</p></div>
+      <div class="card"><p class="lbl">Outils utilisés</p><p>Cisco Packet Tracer, commutateurs Cisco 2960, Cisco IOS</p></div>
+      <div class="card"><p class="lbl">Ce que j'ai réalisé</p><ul><li>Étude d'une topologie en boucle de trois commutateurs</li><li>Identification du commutateur racine (plus petit Bridge ID) et des rôles des ports : racine, désigné, bloqué</li><li>Simulation d'une panne du commutateur racine et observation de la reconvergence</li><li>Changement du commutateur racine en modifiant la priorité</li><li>Sécurisation des ports d'accès avec PortFast et BPDU Guard</li></ul></div>
+      <div class="card"><p class="lbl">Ce que j'en retiens</p><ul><li>Analyser une topologie redondante</li><li>Interpréter la commande <code>show spanning-tree</code></li><li>Anticiper les pannes et sécuriser un réseau commuté</li><li>Diagnostiquer un réseau à partir des commandes show</li></ul></div>
+    </div>
+  </article>
+  <p class="grp">Analyse réseau et cybersécurité · R1.02</p>
+  <article class="proj tp" id="arp">
+    <h3><span class="tpn">TP4</span>Comprendre une attaque de l'homme du milieu (ARP spoofing)</h3>
+    <div class="proj-pic"><div class="photo shot"><img src="img/arp-scapy.png" alt="Script Python Scapy qui forge une trame ARP"></div></div>
+    <div class="proj-txt">
+      <div class="card"><p class="lbl">Contexte</p><p>Travaux pratiques de la ressource R1.02, dans un réseau de test isolé avec des machines virtuelles</p></div>
+      <div class="card"><p class="lbl">Objectif</p><p>Mettre en évidence une faille du protocole ARP en réalisant une attaque de l'homme du milieu dans un réseau de test, puis identifier des contre-mesures.</p></div>
+      <div class="card"><p class="lbl">Outils utilisés</p><p>Kali Linux (attaquant), Debian (victime), Wireshark, traceroute, wget, Python avec Scapy</p></div>
+      <div class="card"><p class="lbl">Ce que j'ai réalisé</p><ul><li>Empoisonnement des tables ARP de la victime depuis la machine attaquante</li><li>Vérification avec <code>traceroute</code> : le trafic de la victime passe par l'attaquant</li><li>Capture et analyse du trafic HTTP de la victime avec Wireshark</li><li>Arrêt de l'attaque et comparaison des tables ARP avant et après</li><li>Écriture d'un script Python avec Scapy qui forge et envoie des trames ARP</li><li>Recherche de contre-mesures pour se protéger de ce type d'attaque</li></ul></div>
+      <div class="card"><p class="lbl">Ce que j'en retiens</p><ul><li>Comprendre le fonctionnement d'ARP et ses limites de sécurité</li><li>Analyser du trafic avec les filtres Wireshark</li><li>Forger des paquets réseau en Python avec Scapy</li><li>Être sensibilisée aux risques d'un réseau local non protégé</li></ul></div>
+    </div>
+  </article>
+  <article class="proj tp" id="wireshark">
+    <h3><span class="tpn">TP1-3</span>Analyser des protocoles réseau avec Wireshark</h3>
+    <div class="proj-pic"><div class="photo shot"><img src="img/tcp-sequence.png" alt="Diagramme de séquencement TCP réalisé à partir d’une capture Wireshark"></div></div>
+    <div class="proj-txt">
+      <div class="card"><p class="lbl">Contexte</p><p>Travaux pratiques de la ressource R1.02 (Principes et architecture des réseaux)</p></div>
+      <div class="card"><p class="lbl">Objectif</p><p>Observer et comprendre le fonctionnement des protocoles ARP, ICMP, TCP, UDP et DNS à partir de captures réelles.</p></div>
+      <div class="card"><p class="lbl">Outils utilisés</p><p>Wireshark, VirtualBox, Kali Linux, Debian, ping, traceroute, wget, nslookup, netcat</p></div>
+      <div class="card"><p class="lbl">Ce que j'ai réalisé</p><ul><li>Analyse des requêtes et réponses ARP et des messages ICMP</li><li>Étude du champ TTL et reconstitution d'un chemin avec <code>traceroute</code></li><li>Décomposition d'une trame HTTP : en-têtes Ethernet, IP et TCP, avec le calcul de leurs tailles</li><li>Diagramme de séquencement d'une connexion TCP : ouverture, transfert, fermeture</li><li>Comparaison de TCP et UDP à travers une requête DNS</li></ul></div>
+      <div class="card"><p class="lbl">Ce que j'en retiens</p><ul><li>Lire et filtrer une capture Wireshark</li><li>Comprendre l'encapsulation des protocoles</li><li>Diagnostiquer un réseau avec ping et traceroute</li><li>Rédiger une analyse technique appuyée sur des captures</li></ul></div>
+    </div>
+  </article>
+  <p class="grp">Systèmes · SAÉ 1.02 et R1.08</p>
+  <article class="proj tp" id="rpi">
+    <h3><span class="tpn">SAÉ 1.02</span>Configurer une Raspberry Pi et un serveur DHCP</h3>
+    <div class="proj-pic"><div class="photo shot"><img src="img/raspberry-dhcp.png" alt="Journal du serveur DHCP sur Debian montrant les échanges avec les clients"></div></div>
+    <div class="proj-txt">
+      <div class="card"><p class="lbl">Contexte</p><p>SAÉ 1.02, TP1 « Configuration de la carte Raspberry Pi »</p></div>
+      <div class="card"><p class="lbl">Objectif</p><p>Mettre en service une carte Raspberry Pi et la faire configurer automatiquement par un serveur DHCP.</p></div>
+      <div class="card"><p class="lbl">Outils utilisés</p><p>Raspberry Pi, VM Debian avec isc-dhcp-server, systemctl, journalctl, Wireshark, mDNS (Avahi)</p></div>
+      <div class="card"><p class="lbl">Ce que j'ai réalisé</p><ul><li>Prise en main de la carte et relevé de ses interfaces réseau (<code>ip a</code>)</li><li>Vérification du serveur DHCP et de sa configuration (réseau, plages d'adresses, passerelle)</li><li>Suivi en temps réel des échanges DHCP dans les journaux système</li><li>Analyse des trames DHCP dans Wireshark : phases DORA, ports UDP 67 et 68</li><li>Accès à la carte par son nom grâce à mDNS (<code>ping nom.local</code>)</li></ul></div>
+      <div class="card"><p class="lbl">Ce que j'en retiens</p><ul><li>Comprendre l'attribution automatique d'adresses avec DHCP</li><li>Administrer un service Linux avec systemctl et journalctl</li><li>Retrouver un équipement sur le réseau local avec mDNS</li><li>Vérifier une configuration par des tests de connectivité</li></ul></div>
+    </div>
+  </article>
+  <article class="proj tp" id="droits">
+    <h3><span class="tpn">R1.08</span>Gérer les droits d'accès sous Linux et Windows</h3>
+    <div class="proj-pic"><div class="photo shot"><img src="img/linux-droits.png" alt="Terminal Linux : vérification des utilisateurs et des groupes BUT1, BUT2 et BUT3"></div></div>
+    <div class="proj-txt">
+      <div class="card"><p class="lbl">Contexte</p><p>TD3 et TD4 de la ressource R1.08 (Bases des systèmes d'exploitation)</p></div>
+      <div class="card"><p class="lbl">Objectif</p><p>Organiser les accès d'utilisateurs répartis en groupes (BUT1, BUT2, BUT3) et sécuriser un répertoire de projet partagé.</p></div>
+      <div class="card"><p class="lbl">Outils utilisés</p><p>Linux (Ubuntu), Windows PowerShell, permissions NTFS, ACL Linux (getfacl, setfacl)</p></div>
+      <div class="card"><p class="lbl">Ce que j'ai réalisé</p><ul><li>Création des utilisateurs et des groupes, et affectation de chacun à son groupe</li><li>Protection des répertoires personnels avec les droits 700</li><li>Mise en place de la même organisation sous Windows avec PowerShell et les permissions NTFS</li><li>Création d'un répertoire partagé <code>/home/projet1</code>, d'abord fermé à tous puis ouvert avec des ACL</li><li>Tests d'accès en se connectant avec chaque utilisateur</li></ul></div>
+      <div class="card"><p class="lbl">Ce que j'en retiens</p><ul><li>Administrer des utilisateurs et des groupes</li><li>Maîtriser les droits Unix et leur notation</li><li>Utiliser les ACL et comprendre le rôle du masque</li><li>Appliquer le principe du moindre privilège</li></ul></div>
+    </div>
+  </article>
+  <p class="grp">Transmission · R1.05</p>
+  <article class="proj tp" id="paire">
+    <h3><span class="tpn">R1.05</span>Mesurer les propriétés d'une paire torsadée</h3>
+    <div class="proj-pic"><div class="photo shot"><img src="img/paire-attenuation.png" alt="Courbe d’atténuation de la paire torsadée en fonction de la fréquence"></div><div class="photo shot"><img src="img/paire-oscillo.jpg" alt="Oscilloscope affichant les impulsions envoyées dans la paire torsadée"></div></div>
+    <div class="proj-txt">
+      <div class="card"><p class="lbl">Contexte</p><p>TP1 et TP2 de la ressource R1.05 (Supports de transmission), réalisés en trinôme</p></div>
+      <div class="card"><p class="lbl">Objectif</p><p>Étudier la propagation d'un signal dans 100 m de paire torsadée : réflexions, écho et atténuation selon la fréquence.</p></div>
+      <div class="card"><p class="lbl">Outils utilisés</p><p>Générateur de basses fréquences (GBF), oscilloscope, rouleau de 100 m de paire torsadée, résistances de charge</p></div>
+      <div class="card"><p class="lbl">Ce que j'ai réalisé</p><ul><li>Mesure du temps de propagation d'une impulsion sur un aller-retour de 200 m</li><li>Observation de l'écho selon la charge en bout de câble : court-circuit, circuit ouvert, résistance adaptée</li><li>Mesure de l'atténuation de 10 kHz à 100 MHz et tracé de la courbe</li><li>Lecture de la fréquence à -6 dB, vers 15 MHz</li><li>Calcul d'un débit binaire à partir du signal observé</li></ul></div>
+      <div class="card"><p class="lbl">Ce que j'en retiens</p><ul><li>Utiliser un oscilloscope et un GBF</li><li>Comprendre l'adaptation d'impédance et les réflexions</li><li>Calculer et interpréter une atténuation en décibels</li><li>Faire le lien entre fréquence et débit</li></ul></div>
     </div>
   </article>
   <nav class="pn" aria-label="Pages">
     <a href="#etudes">← Mes études</a>
+    <a href="#accueil">Sommaire</a>
+    <a href="#projets">Autres projets →</a>
+  </nav>
+</div></section>
+
+<style>
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.cgrid .card h3{color:var(--tan);text-align:left;margin-bottom:10px}
+.cgrid .card ul{margin:0;padding-left:1.1em}.cgrid .card li{margin:5px 0}
+.note{text-align:center;opacity:.8;font-size:15px;margin:22px 0 0}
+@media(max-width:760px){.cgrid{grid-template-columns:1fr}}
+</style>
+<section class="page band" id="p-competences" data-page="competences"><div class="wrap">
+  <h2>Ce que je sais faire</h2>
+  <div class="cgrid"><div class="card"><h3>Réseaux</h3><ul><li>Configuration de commutateurs Cisco en ligne de commande (IOS)</li><li>VLAN, liens trunk et VLAN natif</li><li>Routage inter-VLAN : routeur, router on a stick, commutateur multicouche</li><li>Spanning Tree, PortFast et BPDU Guard</li><li>Analyse de trames avec Wireshark : ARP, ICMP, TCP, UDP</li><li>Simulation de réseaux avec Cisco Packet Tracer</li><li>Attaque ARP spoofing en lab, forge de paquets avec Scapy (Python) et contre-mesures</li></ul></div><div class="card"><h3>Systèmes</h3><ul><li>Linux : ligne de commande et scripts Bash</li><li>Gestion des utilisateurs, des groupes et des droits d'accès (Linux et Windows)</li><li>ACL Linux</li><li>Serveur web Apache avec PHP sur Debian</li><li>Accès à distance avec SSH et transfert avec scp</li><li>Configuration d'une Raspberry Pi</li><li>Serveur DHCP et mDNS</li></ul></div><div class="card"><h3>Développement et électronique</h3><ul><li>HTML et CSS : création et mise en ligne de sites</li><li>Programmation en C</li><li>Arduino et simulation avec Proteus</li><li>Mesures à l'oscilloscope sur une paire torsadée</li></ul></div><div class="card"><h3>Langues et savoir-être</h3><ul><li>Français et shimaoré (langues maternelles)</li><li>Anglais et espagnol</li><li>Rigueur et discipline acquises pendant la Préparation Militaire Marine</li><li>Rédaction de comptes rendus techniques</li><li>Patience et précision</li><li>Premiers secours (PSC1)</li></ul></div></div>
+  <p class="note">Compétences pratiquées en travaux pratiques et en SAÉ au cours de ma 1re année de BUT R&amp;T.</p>
+  <nav class="pn" aria-label="Pages">
+    <a href="#projets">← Autres projets</a>
     <a href="#accueil">Sommaire</a>
     <a href="#contact">Contact →</a>
   </nav>
@@ -288,8 +515,13 @@ a{color:inherit}
 .ct{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
 .ct-info{background:var(--beige);color:var(--wine);border-radius:22px;padding:28px 30px;box-shadow:0 10px 24px rgba(0,0,0,.3)}
 .ct-info h3{color:var(--wine);text-align:left}
-.ct-info p{margin:12px 0 0;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ct-info{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.ct-info h3{flex-basis:100%;margin:0}
+.ct-info p{margin:0!important;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .ct-info svg{width:40px;height:40px;flex:none;stroke:var(--wine);fill:none;stroke-width:1.6}
+.cv-row{margin-top:6px!important}
+.ct-info a.btn.cv{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--beige);background:var(--wine)}
+.btn.cv svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ct-info a{color:var(--wine);text-underline-offset:5px;overflow-wrap:anywhere}
 .btn{font:inherit;font-size:16px;background:var(--wine);color:var(--beige);border:0;border-radius:999px;padding:0 20px;min-height:44px;cursor:pointer}
 .btn:hover{filter:brightness(1.2)}
@@ -304,8 +536,8 @@ form .btn{background:var(--tan);color:var(--wine);justify-self:start;font-size:1
 @media(max-width:760px){.ct{grid-template-columns:1fr}form.card{grid-template-columns:1fr}}
 </style>
 <section class="page band" id="p-contact" data-page="contact"><div class="wrap">
-  <h2>Contact</h2>
-  <p class="lead">Une question, une proposition de stage ou d'alternance ? Écrivez-moi !</p>
+  <h2>Un stage ou une alternance à proposer ?</h2>
+  <p class="lead">Je recherche un stage ou une alternance en réseaux, télécommunications ou cybersécurité pour 2027. Écrivez-moi !</p>
   <div class="ct">
     <div class="ct-info">
       <h3>Mes coordonnées</h3>
@@ -314,6 +546,7 @@ form .btn{background:var(--tan);color:var(--wine);justify-self:start;font-size:1
         <a href="mailto:m.assani@rt-iut.re">m.assani@rt-iut.re</a>
       </p>
       <p><button class="btn" id="copyMail" type="button">Copier l'adresse</button></p>
+      <p class="cv-row"><a class="btn cv" href="CV_Maysane_ASSANI.pdf" download="CV_Maysane_ASSANI.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>Télécharger mon CV</a></p>
     </div>
     <form class="card" id="form" novalidate>
       <label>Votre nom<input id="f-nom" name="nom" autocomplete="name" required></label>
@@ -324,7 +557,7 @@ form .btn{background:var(--tan);color:var(--wine);justify-self:start;font-size:1
     </form>
   </div>
   <nav class="pn" aria-label="Pages">
-    <a href="#projets">← Mes projets</a>
+    <a href="#competences">← Compétences</a>
     <a href="#accueil">Retour au sommaire →</a>
   </nav>
 </div></section>
@@ -348,8 +581,8 @@ form .btn{background:var(--tan);color:var(--wine);justify-self:start;font-size:1
 
 <script>
 {
-  const pages=['accueil','apropos','etudes','projets','contact'];
-  const anchors={henne:'projets',site:'projets',maurice:'projets'};
+  const pages=['accueil','apropos','etudes','iut','projets','competences','contact'];
+  const anchors={site:'projets',tp1:'iut',tp2:'iut',tp3:'iut',tp4:'iut',arp:'iut',wireshark:'iut',rpi:'iut',droits:'iut',paire:'iut'};
   function show(){
     const h=location.hash.slice(1)||'accueil';
     const p=pages.includes(h)?h:(anchors[h]||'accueil');
@@ -357,7 +590,7 @@ form .btn{background:var(--tan);color:var(--wine);justify-self:start;font-size:1
     document.querySelectorAll('.top nav a').forEach(a=>{
       if(a.getAttribute('href')==='#'+p)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
     });
-    const titles={accueil:'Portfolio',apropos:'À propos de moi',etudes:'Mes études',projets:'Mes projets',contact:'Contact'};
+    const titles={accueil:'Portfolio',apropos:'À propos de moi',etudes:'Mes études',projets:'Autres projets',iut:'Projets IUT',competences:'Compétences',contact:'Contact'};
     document.title=titles[p]+' – ASSANI Maysane';
     if(anchors[h]){const el=document.getElementById(h);if(el)requestAnimationFrame(()=>el.scrollIntoView({behavior:'smooth'}));}
     else window.scrollTo(0,0);
@@ -372,6 +605,17 @@ form .btn{background:var(--tan);color:var(--wine);justify-self:start;font-size:1
   document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
   window.addEventListener('hashchange',closeLb);
 
+  const cvLink=document.querySelector('a.btn.cv');
+  if(cvLink&&window.claude&&typeof window.claude.use==='function'){
+    let dl=null;
+    window.claude.use('downloads').then(n=>{dl=n}).catch(()=>{});
+    cvLink.addEventListener('click',async e=>{
+      if(!dl)return;
+      e.preventDefault();
+      try{const r=await fetch('CV_Maysane_ASSANI.pdf');const blob=await r.blob();await dl.save({filename:'CV_Maysane_ASSANI.pdf',data:blob});}
+      catch(err){if(!err||err.code!=='declined')window.open('CV_Maysane_ASSANI.pdf','_blank');}
+    });
+  }
   const b=document.getElementById('copyMail');
   b.addEventListener('click',async()=>{
     try{await navigator.clipboard.writeText('m.assani@rt-iut.re');b.textContent='Adresse copiée !'}
